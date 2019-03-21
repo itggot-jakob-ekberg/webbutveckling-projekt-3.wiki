@@ -11,6 +11,15 @@ Vad gick dåligt?
 Det var svårt att centrera mina objekt utan att centrera allt. Det gick inte super bra med att centrera det som jag ville med align items och justify content och liknande. Så jag valde att använda position absolute istället. 
 
 
+# 2019-03-21
+
+Vad har jag gjort?
+
+Vad gick bra?
+
+Vad gick dåligt?
+
+
 # 2019-03-07
 
 Vad har jag gjort?
