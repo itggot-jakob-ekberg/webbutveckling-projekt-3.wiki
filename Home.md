@@ -1,5 +1,19 @@
 Welcome to the webbutveckling-projekt-3 wiki!
 
+# 2019-03-26
+
+Vad har jag gjort?
+Ändrade xd skiss för jag hade glömt en produkt sida, samt ändrade pilar till en read more knapp. Jag tog bort Landscape och portait sidorna och bytte ut dem mot en stor product sida itsället då jag kom på att de skulle vara samma sak ändå.
+
+Dessa ändringar gjorde jag inte bara i min xd prototyp utan också på min hemsida. 
+Ändrade i menyn så att det bara finns tre alternativ då landscape och portraits blev till en. Lade till hur det ska se ut när en produkt ligger i produkt listan samt lade till en read more knapp. Det är en a tag som deler till buy.html där man kan se bilden, målarens namn, lite info m bilden, storlek, pris och en köp knapp. 
+
+Vad gick bra?
+Det mesta gick bra då jag inte stötte på så många problem. Men jag kom på att jag hade glömt en sida för produkten när man vill köpa dem. Från början hade jag tänkt att ha en knapp som bara puttade ner allt annat i listan och visade info pris och en köp knapp. Men jag kom på att det inte skulle gå om man tryckte på en produkt från deals-sidan som man startade på. Därför ändrade jag det i min skiss vilket gick bra. Jag kom också på att portraits och landscapes var identiska så jag kombinerade dem till en sida för att spara jobb, vilket också gick bra. 
+
+Vad gick dåligt?
+inget då jag inte gjorde något allt för komplicerat.
+
 # 2019-03-21
 
 Vad har jag gjort?
