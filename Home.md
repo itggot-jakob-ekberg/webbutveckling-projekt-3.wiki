@@ -1,4 +1,18 @@
 Welcome to the webbutveckling-projekt-3 wiki!
+# 2019-03-28
+Vad har jag gjort?
+Börjat anpassa för dektop. Anpassade gridd för desktop på alla sidor.
+
+Hade problem med att sätta en margin mellan de tre "seperators" på product sidan då det inte fick plats med margin och allt puttades till höger.
+
+Löste det genom att göra tunna extra columner i gridd istället där inget kan lägga sig. Detta var pga seperators alltid var 100% width och jag ville inte ändra det för jag använder dem på så många ställen .
+
+Vad gick bra?
+Inte så mycket
+
+Vad gick dåligt?
+Att anpassa gridd på Home sidan så att de sex små fyrkanterna lade sig brevid den stora.
+
 # 2019-03-27
 Vad har jag gjort?
 ag har gjort bilderna som ska "säljas". Jag har gjort tre olika bilder, deepblue, the gentleman och Lonesome tree. Alla tre gjordes i paint och redigerades i photoshop för att mobil anpassas. Alla bilder har därför en vanlig version och en mobile version där jag scalade ner bilderna för att passa för mobilen. Den vanliga versionen kommer jag ha kvar även om den inte tänker användas till desktop versionen för att undvika destruktiv bildredigering, i fall jag skulle vilja ändra på något. 
