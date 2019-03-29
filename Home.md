@@ -1,4 +1,15 @@
 Welcome to the webbutveckling-projekt-3 wiki!
+# 2019-03-27
+Vad har jag gjort?
+ag har gjort bilderna som ska "säljas". Jag har gjort tre olika bilder, deepblue, the gentleman och Lonesome tree. Alla tre gjordes i paint och redigerades i photoshop för att mobil anpassas. Alla bilder har därför en vanlig version och en mobile version där jag scalade ner bilderna för att passa för mobilen. Den vanliga versionen kommer jag ha kvar även om den inte tänker användas till desktop versionen för att undvika destruktiv bildredigering, i fall jag skulle vilja ändra på något. 
+
+Jag kopierade buy.html en till varje bild och bytte namn på buy.html till deepblue.html . Jag hade först alla bilder i en div med en tempbox class. Men då märkte jag att bilderna inte alltid visades helt då alla tempbox element var lika stora. Därför bytte jag till att använda en img tag istället då de har olika storlek beroende på bilden som används. På grund av att alla bilder hade olika dimensioner så var detta mer lämpligt då de kunde ha olika former med en img tagg istället. Jag bytte också min grid på produkt listan samt specefika produkt sidan (products.html och deepblue/gentleman/Lonesome-tree .html) istället för att använda fractions bytte jag till auto på mina rows då jag ville att de skulle anpassas till innehållet och då lät mig lättare ändra på saker som margin på de olika elementen. Märkte också att det var rätt onödigt att ha 2 kolumner på dessa sidor då de gjorde att saker inte centrerade sig rätt. Därför bytte jag mina 2 colums som var 1 fr var till 1 kolumn som var 100%.
+
+Vad gick bra?
+Bild redigeringen.
+
+Vad gick dåligt?
+inget.
 
 # 2019-03-26
 
