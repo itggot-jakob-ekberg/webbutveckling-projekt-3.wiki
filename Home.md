@@ -1,4 +1,24 @@
 Welcome to the webbutveckling-projekt-3 wiki!
+
+Vad blev jag stoltast över?
+Jag gillade min ide som jag hade på min skiss. Jag tycker den såg väldigt "clean" och proffsig ut. Men det var svårt att återskapa samma känsla på min verkliga version. 
+
+Vad var svårast?
+Att centrera saker. Detta var nog det som tog mest tid för mig i början och det känns som jag slösade väldigt mycket tid på detta. Det är en sak som jag har gjort många gånger innan och gjorde mig väldigt frustrerad när det inte fungerade på alla sätt jag än gjorde. Nu tycker jag inte det var så svårt då jag använder en annan metod nu (margins) men just då tyckte jag det var svårt. Det är lite tråkigt för detta är en sån basic del som jag bara har glömt helt enkelt.
+
+Vilka förbättringar kan du göra?
+Jag kan försöka göra den lite mer som min skiss. Jag behöver några fler "seperators" lite här och var, samt ändra typsnitten på de flesta texter så man får lite kontrast i texter och göra det snyggare. Jag skulle kanske ändra lite på min design också och kanske lägga till någon fin matchande bakgrunds bild på frammsidan, eftersom den ser lite tråkig ut i nu på slutet när jag kollar på den lite mer noggrant.
+
+# 2019-03-29
+Vad har jag gjort?
+Jag har redigerat bilder som jag har på min första sidorna. Jag lade till en liten skylt där det står 30%, och en där det står "buy 3 for the price of 6!".Jag har anpassat grid till desktop på produkt sidan, samt på de tre sidorna för varje bild. När jag anpassade mitt grid för de tre sidorna för varje bild, så var det alltid 3 kolumner när det stod att jag skulle ha 2. Detta var pga min seperator och min titel hade grid-column: span 3; vilket gjorde att mitt grid fick 3 columns även när jag ville ha 2. Jag var tvungen att ändra det med en speciell class som jag gav till just dessa element och med den ändrade till span 2 istället. Jag var också tvungen att byta mina img taggar mot div med classer igen. Då jag tyckte img taggen var funktionen som jag ville ha kunde jag däremot inte ändra bilden på den när jag sen bytte över till desktop. Jag skulle ha en större bild på desktop än på mobile så man slipper ladda ner lika stora bilder när man går in på hemsidan på mobilen. Detta kunde man inte göra med img taggar (men man kan säkert med javascript) och därför använde jag div istället. Det gör dock inte så stor skillnad bara att man specificerar storleken på elementet när man säger vilken bild som ska vara på vilken div.
+
+Vad gick bra?
+Bildredigeringen gick snabbt och enkelt.
+
+Vad gick dåligt?
+mina img taggar blev till ett problen när jag bytte till desktop så bytte ut dem mot div med class istället.
+
 # 2019-03-28
 Vad har jag gjort?
 Börjat anpassa för dektop. Anpassade gridd för desktop på alla sidor.
